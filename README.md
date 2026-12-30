@@ -1,0 +1,36 @@
+# Lorentz Mirror Model in Lean
+
+This repository documents Lean-verified mathematical results obtained in a research project conducted by [Xuesong Fu](https://github.com/Cedrus1112) and [Zhenyao Sun](https://github.com/zhenyao-sun), with substantial assistance from frontier large language models. A separate mathematical exposition is planned. For potential collaborations, please contact [zhenyao.sun@gmail.com](mailto:zhenyao.sun@gmail.com).
+
+## Formalized results
+
+### Result 1
+
+For the i.i.d. Lorentz mirror model on the square lattice, with mirror density $q\in(0,1)$ and equally likely mirror orientations, almost surely every trajectory is a finite closed circuit.
+
+### Result 2
+
+For every fixed dimension $d\geq 3$, consider the i.i.d. Lorentz mirror model in which each vertex is assigned the straight pairing with probability $1-p$ and a uniformly sampled perfect matching with probability $p$.
+
+- **Escape.** For sufficiently small $p>0$, a trajectory escapes with positive probability, and almost surely there are infinitely many distinct infinite trajectories. The probability of closure is asymptotic to $C_dp$ as $p\downarrow 0$, where $C_d>0$ is an explicit dimension-dependent constant.
+
+- **Diffusion.** Conditional on escape, the trajectory under diffusive scaling $\sqrt{p/n}$ converges to Brownian motion with covariance $v_d(p)tI_d$, where
+
+  $$\lim_{p\downarrow 0}v_d(p)=\frac{2d-1}{d(d-1)}.$$
+
+## Lean code
+
+The formalizations are organized into two independent Lean projects:
+
+- [`Lorentz-2D-Lean`](./Lorentz-2D-Lean)
+- [`Lorentz-3D-Plus-Lean`](./Lorentz-3D-Plus-Lean)
+
+Each project specifies its own Lean toolchain and dependencies. To build either project, run `lake build` from the corresponding directory.
+
+## Citation
+
+If you use or build upon these results, please cite this repository and the relevant commit.
+
+## License
+
+The Lean code is released under the [MIT License](./LICENSE).
