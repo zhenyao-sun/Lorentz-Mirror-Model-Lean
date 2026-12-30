@@ -1,6 +1,6 @@
 # Lorentz Mirror Model in Lean
 
-This repository documents Lean-verified mathematical results obtained in a research project conducted by [Xuesong Fu](https://github.com/Cedrus1112) and [Zhenyao Sun](https://github.com/zhenyao-sun), with substantial assistance from frontier large language models. A separate mathematical exposition is planned. For potential collaborations, please contact [zhenyao.sun@gmail.com](mailto:zhenyao.sun@gmail.com).
+This repository documents Lean-verified mathematical results obtained in a research project conducted by [Xuesong Fu](https://github.com/Cedrus1112) ([fuxs@smail.xtu.edu.cn](mailto:fuxs@smail.xtu.edu.cn)) and [Zhenyao Sun](https://github.com/zhenyao-sun) ([zhenyao.sun@gmail.com](mailto:zhenyao.sun@gmail.com)), with substantial assistance from frontier large language models. A separate mathematical exposition is planned. For potential collaborations, please contact us.
 
 ## Formalized results
 
