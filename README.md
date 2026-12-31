@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25815717.svg)](https://doi.org/10.5281/zenodo.25815717)
 
-This repository documents Lean-verified mathematical results obtained in a research project conducted by [Xuesong Fu](https://github.com/Cedrus1112) ([fuxs@smail.xtu.edu.cn](mailto:fuxs@smail.xtu.edu.cn)) and [Zhenyao Sun](https://github.com/zhenyao-sun) ([zhenyao.sun@gmail.com](mailto:zhenyao.sun@gmail.com)), with substantial assistance from frontier large language models.
+This repository documents Lean-verified mathematical results obtained in a research project conducted by [Xuesong Fu](https://github.com/Cedrus1112) ([fuxs@smail.xtu.edu.cn](mailto:fuxs@smail.xtu.edu.cn)), [Zhenyao Sun](https://github.com/zhenyao-sun) ([zhenyao.sun@gmail.com](mailto:zhenyao.sun@gmail.com)), and Xingcheng Xu, with substantial assistance from frontier large language models.
 
 ## Formalized results
 
@@ -33,7 +33,7 @@ Each project specifies its own Lean toolchain and dependencies. To build either 
 
 If you use or build upon these results, please cite:
 
-> X. Fu and Z. Sun, *Lorentz Mirror Model in Lean*, version 1.0.0, Zenodo, 2026. [https://doi.org/10.5281/zenodo.25815717](https://doi.org/10.5281/zenodo.25815717).
+> X. Fu, Z. Sun and X. Xu, *Lorentz Mirror Model in Lean*, version 1.0.0, Zenodo, 2026. [https://doi.org/10.5281/zenodo.25815717](https://doi.org/10.5281/zenodo.25815717).
 
 ## License
 
