@@ -6,6 +6,8 @@ authors:
     given-names: Xuesong
   - family-names: Sun
     given-names: Zhenyao
+  - family-names: Xu
+    given-names: Xingcheng
 version: "1.0.0"
 doi: 10.5281/zenodo.25815717
 date-released: 2026-12-31
